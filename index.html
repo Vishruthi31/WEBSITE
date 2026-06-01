@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>V Branding & Advertising</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.png">
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact">
+            <button class="quote-btn">GET A QUOTE</button>
+        </a>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-left">
+            <p class="small-text">STRATEGY. CREATIVITY. IMPACT.</p>
+
+            <h1>WE BUILD BRANDS THAT COMMAND ATTENTION.</h1>
+
+            <p class="hero-description">
+                V Branding & Advertising is a boutique creative agency crafting iconic brand experiences.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#services">
+                    <button class="yellow-btn">OUR SERVICES</button>
+                </a>
+                <a href="https://drive.google.com/drive/folders/11AN0gCczLZO_-_qN-PSnWzKzThw5TDEt" target="_blank">
+                    <button class="border-btn">VIEW MORE WORKS</button>
+                </a>
+            </div>
+        </div>
+
+   
+
+        <!-- HERO RIGHT -->
+        <div class="hero-right">
+            <img src="images/hero.png">
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2>ABOUT US</h2>
+        <h1>Who We Are</h1>
+        <p>V Branding & Advertising is a boutique creative agency dedicated to building distinctive, high-value brands.</p>
+
+        <div class="about-boxes">
+            <div class="about-card">
+                <h3>Our Vision</h3>
+                <p>To build brands that are iconic, influential, and unforgettable.</p>
+            </div>
+            <div class="about-card">
+                <h3>Our Mission</h3>
+                <p>To deliver sophisticated branding and digital solutions.</p>
+            </div>
+            <div class="about-card">
+                <h3>Why Choose Us</h3>
+                <p>Timeless Design • Strategic Thinking • Future-Ready Technology</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <h2>WHAT WE DO</h2>
+        <h1>Our Services</h1>
+
+        <div class="service-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-pen-nib"></i>
+                <h3>Brand Design</h3>
+                <p>Sophisticated logos and identity systems.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-camera"></i>
+                <h3>Ad Shoots</h3>
+                <p>Cinematic shoots and premium visuals.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Website Development</h3>
+                <p>Modern responsive websites.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>App Development</h3>
+                <p>Elegant scalable applications.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-video"></i>
+                <h3>AI Video Production</h3>
+                <p>AI powered visual storytelling.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-bullhorn"></i>
+                <h3>Content Creation</h3>
+                <p>Strategic engaging content.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- WORK -->
+<!-- WORK -->
+<section class="work" id="work">
+ 
+    <h2>OUR WORK</h2>
+    <h1>Selected Works</h1>
+ 
+    <div class="work-showcase">
+ 
+        <!-- ══════════════════════════════ -->
+        <!-- LEFT SLIDER  (work7–work10)   -->
+        <!-- ══════════════════════════════ -->
+        <div class="work-slideshow" id="leftSlideshow">
+ 
+            <button class="slide-arrow slide-prev" onclick="changeMini('left', -1)">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+ 
+            <div class="slide-track">
+ 
+                <div class="slide active" onclick="openLightbox('left', 0)">
+                    <img src="images/work7.jpeg" alt="Work 7">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('left', 1)">
+                    <img src="images/work8.jpeg" alt="Work 8">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('left', 2)">
+                    <img src="images/work9.jpeg" alt="Work 9">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('left', 3)">
+                    <img src="images/work10.jpeg" alt="Work 10">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+            </div>
+ 
+            <button class="slide-arrow slide-next" onclick="changeMini('left', 1)">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+ 
+            <div class="slide-dots" id="leftDots">
+                <span class="dot active" onclick="goMini('left',0)"></span>
+                <span class="dot"        onclick="goMini('left',1)"></span>
+                <span class="dot"        onclick="goMini('left',2)"></span>
+                <span class="dot"        onclick="goMini('left',3)"></span>
+            </div>
+ 
+            <div class="slide-counter">
+                <span id="leftCurrent">1</span> / <span>4</span>
+            </div>
+ 
+        </div>
+ 
+ 
+        <!-- ══════════════════════════════ -->
+        <!-- CENTER SLIDER  (work1–work6)  -->
+        <!-- ══════════════════════════════ -->
+        <div class="work-slideshow" id="centerSlideshow">
+ 
+            <button class="slide-arrow slide-prev" onclick="changeWork(-1)">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+ 
+            <div class="slide-track">
+ 
+                <div class="slide active" onclick="openLightbox('center', 0)">
+                    <img src="images/work1.jpg" alt="Work 1">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('center', 1)">
+                    <img src="images/work2.jpeg" alt="Work 2">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('center', 2)">
+                    <img src="images/work3.jpg" alt="Work 3">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('center', 3)">
+                    <img src="images/work4.jpg" alt="Work 4">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('center', 4)">
+                    <img src="images/work5.jpeg" alt="Work 5">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('center', 5)">
+                    <img src="images/work6.jpeg" alt="Work 6">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+            </div>
+ 
+            <button class="slide-arrow slide-next" onclick="changeWork(1)">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+ 
+            <div class="slide-dots" id="centerDots">
+                <span class="dot active" onclick="goToWork(0)"></span>
+                <span class="dot"        onclick="goToWork(1)"></span>
+                <span class="dot"        onclick="goToWork(2)"></span>
+                <span class="dot"        onclick="goToWork(3)"></span>
+                <span class="dot"        onclick="goToWork(4)"></span>
+                <span class="dot"        onclick="goToWork(5)"></span>
+            </div>
+ 
+            <div class="slide-counter">
+                <span id="currentSlide">1</span> / <span>6</span>
+            </div>
+ 
+        </div>
+ 
+ 
+        <!-- ══════════════════════════════ -->
+        <!-- RIGHT SLIDER  (work11–work14) -->
+        <!-- ══════════════════════════════ -->
+        <div class="work-slideshow" id="rightSlideshow">
+ 
+            <button class="slide-arrow slide-prev" onclick="changeMini('right', -1)">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+ 
+            <div class="slide-track">
+ 
+                <div class="slide active" onclick="openLightbox('right', 0)">
+                    <img src="images/work11.jpeg" alt="Work 11">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('right', 1)">
+                    <img src="images/work12.jpeg" alt="Work 12">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('right', 2)">
+                    <img src="images/work13.jpeg" alt="Work 13">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+                <div class="slide" onclick="openLightbox('right', 3)">
+                    <img src="images/work14.jpeg" alt="Work 14">
+                    <div class="slide-overlay">
+                        <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full</span>
+                    </div>
+                </div>
+ 
+            </div>
+ 
+            <button class="slide-arrow slide-next" onclick="changeMini('right', 1)">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+ 
+            <div class="slide-dots" id="rightDots">
+                <span class="dot active" onclick="goMini('right',0)"></span>
+                <span class="dot"        onclick="goMini('right',1)"></span>
+                <span class="dot"        onclick="goMini('right',2)"></span>
+                <span class="dot"        onclick="goMini('right',3)"></span>
+            </div>
+ 
+            <div class="slide-counter">
+                <span id="rightCurrent">1</span> / <span>4</span>
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>
+
+
+<!-- ============================================================ -->
+<!--  LIGHTBOX POPUP — paste this right AFTER </section> above   -->
+<!--  (or keep it where your existing image-popup div is)        -->
+<!-- ============================================================ -->
+
+<!-- ============================================================
+     LIGHTBOX — paste immediately AFTER the </section> above
+     DELETE your old lightbox/image-popup div if present
+============================================================ -->
+ 
+<div class="lightbox" id="lightbox">
+    <button class="lb-close" onclick="closeLightbox()">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+    <button class="lb-arrow lb-prev" onclick="changeLightbox(-1)">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <div class="lb-img-wrap">
+        <img id="lightboxImg" src="" alt="">
+    </div>
+    <button class="lb-arrow lb-next" onclick="changeLightbox(1)">
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+    <div class="lb-counter">
+        <span id="lbCurrent">1</span> / <span id="lbTotal">6</span>
+    </div>
+</div>
+
+
+
+
+<script>
+ 
+
+ 
+// ── SLIDER STATE ──────────────────────────────────────────────
+const sliders = {
+    center: { index: 0, auto: null, images: centerImages, slideshowId: 'centerSlideshow', dotsId: 'centerDots', counterId: 'currentSlide' },
+    left:   { index: 0, auto: null, images: leftImages,   slideshowId: 'leftSlideshow',   dotsId: 'leftDots',   counterId: 'leftCurrent'  },
+    right:  { index: 0, auto: null, images: rightImages,  slideshowId: 'rightSlideshow',  dotsId: 'rightDots',  counterId: 'rightCurrent' }
+};
+ 
+ 
+// ── UPDATE A SLIDER ───────────────────────────────────────────
+function updateSlider(side) {
+    const s      = sliders[side];
+    const slides = document.querySelectorAll(`#${s.slideshowId} .slide`);
+    const dots   = document.querySelectorAll(`#${s.dotsId} .dot`);
+ 
+    slides.forEach((el, i) => el.classList.toggle('active', i === s.index));
+    dots.forEach((el, i)   => el.classList.toggle('active', i === s.index));
+    document.getElementById(s.counterId).textContent = s.index + 1;
+}
+ 
+ 
+// ── CHANGE SLIDE ──────────────────────────────────────────────
+function changeSlider(side, dir) {
+    const s = sliders[side];
+    s.index = (s.index + dir + s.images.length) % s.images.length;
+    updateSlider(side);
+    resetAuto(side);
+}
+ 
+// aliases used by the buttons
+function changeWork(dir)        { changeSlider('center', dir); }
+function changeMini(side, dir)  { changeSlider(side, dir); }
+ 
+ 
+// ── GO TO SPECIFIC SLIDE ──────────────────────────────────────
+function goToWork(i)       { sliders.center.index = i; updateSlider('center'); resetAuto('center'); }
+function goMini(side, i)   { sliders[side].index  = i; updateSlider(side);    resetAuto(side);    }
+ 
+ 
+// ── AUTOPLAY ──────────────────────────────────────────────────
+function resetAuto(side) {
+    clearInterval(sliders[side].auto);
+    const interval = side === 'center' ? 4000 : 3500;
+    sliders[side].auto = setInterval(() => changeSlider(side, 1), interval);
+}
+ 
+resetAuto('center');
+resetAuto('left');
+resetAuto('right');
+ 
+ 
+// ── LIGHTBOX ──────────────────────────────────────────────────
+let lbImages = [];
+let lbIndex  = 0;
+ 
+function openLightbox(side, index) {
+    if (side === 'center')     lbImages = centerImages;
+    else if (side === 'left')  lbImages = leftImages;
+    else                       lbImages = rightImages;
+ 
+    lbIndex = index;
+    const img = document.getElementById('lightboxImg');
+    img.src             = lbImages[lbIndex];
+    img.style.opacity   = '1';
+    img.style.transform = 'scale(1)';
+    document.getElementById('lbCurrent').textContent = lbIndex + 1;
+    document.getElementById('lbTotal').textContent   = lbImages.length;
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+}
+ 
+function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = 'auto';
+}
+ 
+function changeLightbox(dir) {
+    lbIndex = (lbIndex + dir + lbImages.length) % lbImages.length;
+    const img = document.getElementById('lightboxImg');
+    img.style.opacity   = '0';
+    img.style.transform = 'scale(0.94)';
+    setTimeout(() => {
+        img.src             = lbImages[lbIndex];
+        img.style.opacity   = '1';
+        img.style.transform = 'scale(1)';
+        document.getElementById('lbCurrent').textContent = lbIndex + 1;
+    }, 180);
+}
+ 
+document.getElementById('lightbox').addEventListener('click', function(e) {
+    if (e.target === this) closeLightbox();
+});
+ 
+document.addEventListener('keydown', function(e) {
+    const lb = document.getElementById('lightbox');
+    if (lb.classList.contains('open')) {
+        if (e.key === 'ArrowRight') changeLightbox(1);
+        if (e.key === 'ArrowLeft')  changeLightbox(-1);
+        if (e.key === 'Escape')     closeLightbox();
+    }
+});
+ 
+</script>
+
+
+
+ 
+
+
+    <!-- PACKAGES -->
+    <section class="packages" id="packages">
+        <h2>OUR PACKAGES</h2>
+        <h1>Packages for Brand Promotion</h1>
+
+        <div class="package-grid">
+
+            <!-- PACKAGE 1 -->
+            <div class="package-card">
+                <h3>BASIC</h3>
+                <h1>₹19,999</h1>
+                <p>/month</p>
+                <ul>
+                    <li>Creative Editing</li>
+                    <li>5-High Quality Videos</li>
+                    <li>Trend-Based Reels & ADS</li>
+                    <li>Brand-Focused Storytelling</li>
+                </ul>
+                <a href="#contact"><button>CONTACT US</button></a>
+            </div>
+
+            <!-- PACKAGE 2 -->
+            <div class="package-card active">
+                <h3>PREMIUM</h3>
+                <h1>₹45,000</h1>
+                <p>/month</p>
+                <ul>
+                    <li>15-High-Quality Videos</li>
+                    <li>Creative Editing</li>
+                    <li>Trend-Based Reels & ADS</li>
+                    <li>Brand-Focused Storytelling</li>
+                    <li>2 Influencer Collab</li>
+                </ul>
+                <a href="#contact"><button>CONTACT US</button></a>
+            </div>
+
+            <!-- PACKAGE 3 -->
+            <div class="package-card">
+                <h3>ENTERPRISE</h3>
+                <h1>₹55,000</h1>
+                <p>/month</p>
+                <ul>
+                    <li>Custom Strategy</li>
+                    <li>20-High-Quality Video Shoots</li>
+                    <li>Priority Support</li>
+                    <li>3-Influencer Collab</li>
+                    <li>Trend-Based Reels & ADS</li>
+                    <li>Brand-Focused Storytelling</li>
+                </ul>
+                <a href="#contact"><button>CONTACT US</button></a>
+            </div>
+
+        </div>
+
+        <!-- CLIENT SLIDER -->
+        <div class="client-slider">
+            <div class="slider-track">
+                <div class="client-box glow1">Sri Torona Naturals</div>
+                <div class="client-box glow2">Toast & Tonic Restro Bar</div>
+                <div class="client-box glow3">Sri Ahara Foods</div>
+                <div class="client-box glow4">Sri Balamurugan Earth Movers</div>
+                <div class="client-box glow5">Bud-e</div>
+                <div class="client-box glow6">Dhaksha Real Estate</div>
+                <!-- DUPLICATED FOR SEAMLESS LOOP -->
+                <div class="client-box glow1">Sri Torona Naturals</div>
+                <div class="client-box glow2">Toast & Tonic Restro Bar</div>
+                <div class="client-box glow3">Sri Ahara Foods</div>
+                <div class="client-box glow4">Sri Balamurugan Earth Movers</div>
+                <div class="client-box glow5">Bud-e</div>
+                <div class="client-box glow6">Dhaksha Real Estate</div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <div class="contact-left">
+            <h1>Contact <span>Us</span></h1>
+            <p>Let's build something iconic together.</p>
+
+            <div class="social-icons">
+                <a href="https://www.instagram.com/vbrand_advertising?igsh=c21zNWY1YTduMXlv&utm_source=qr" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/share/1BCk8BZxpt/?mibextid=wwXIfr" target="_blank">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.linkedin.com/company/112765280/admin/page-posts/published/" target="_blank">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://wa.me/919655764647" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- FORM — ✅ points to save_contact.php which saves to customers.csv -->
+        <div class="contact-right">
+            
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Enter Your Name" required>
+        <input type="email" id="email" placeholder="Enter Your Email" required>
+        <input type="text" id="subject" placeholder="Enter Your Subject" required>
+        <textarea id="message" rows="8" placeholder="Enter Your Message" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+           
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>V Branding & Advertising © 2026</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+

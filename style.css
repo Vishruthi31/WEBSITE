@@ -1,0 +1,1682 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+
+    background:#021426;
+    color:white;
+    overflow-x:hidden;
+
+    zoom:90%;
+}
+
+
+
+/* NAVBAR */
+
+.navbar{
+
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 10%;
+    max-width: 1400px;
+    margin:0 auto;
+
+    background:#04152d;
+
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+.logo img{
+
+    width:170px;
+}
+
+.nav-links{
+
+    display:flex;
+    gap:40px;
+
+    list-style:none;
+}
+
+.nav-links a{
+
+    color:rgb(255, 255, 255);
+    text-decoration:none;
+
+    transition:0.4s;
+    font-size:20px;
+}
+
+.nav-links a:hover{
+
+    color:#00d9ff;
+}
+
+.quote-btn{
+
+    padding:14px 35px;
+
+    border:none;
+
+    background:#f4b400;
+
+    border-radius:10px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+.quote-btn:hover{
+
+    transform:scale(1.05);
+}
+
+
+
+
+/* HERO SECTION */
+
+.hero{
+
+    min-height:80vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+
+
+
+    padding:60px 80px;
+
+    gap:50px;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+
+
+/* LEFT CONTENT */
+
+.hero-left{
+
+    width:45%;
+
+    z-index:2;
+}
+
+.hero-left h1{
+
+    font-size:58px;
+
+    line-height:1.05;
+
+    margin:20px 0;
+
+    font-weight:800;
+}
+
+.small-text{
+
+    color:#f4b400;
+
+    letter-spacing:2px;
+
+    font-size:15px;
+}
+
+.hero-description{
+
+    color:#d2d2d2;
+
+    line-height:1.9;
+
+    margin-bottom:30px;
+
+    font-size:16px; 
+}
+
+
+
+/* HERO BUTTONS */
+
+/* HERO BUTTONS */
+.yellow-btn {
+    padding: 16px 38px;
+    border: none;
+    background: #f4b400;
+    color: #021426;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.yellow-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(244, 180, 0, 0.5);
+}
+
+.border-btn {
+    padding: 16px 38px;
+    border: 2px solid #ffffff;
+    background: transparent;
+    color: #ffffff;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.border-btn:hover {
+    border-color: #00d9ff;
+    color: #00d9ff;
+    transform: scale(1.05);
+}
+
+
+/* RIGHT IMAGE */
+
+.hero-right{
+
+    width:55%;
+
+    height:100%;
+
+    display:flex;
+    justify-content:flex-end;
+    align-items:flex-end;
+
+    position:relative;
+}
+
+
+
+/* MAIN IMAGE */
+
+.hero-right img{
+
+    width:95%;
+
+    height:auto;
+
+    object-fit:cover;
+
+    border-radius:20px 20px 0px 0px;
+
+    animation:floatImage 5s ease-in-out infinite;
+
+    filter:drop-shadow(0px 0px 40px rgba(0,0,0,0.5));
+}
+
+
+
+/* IMAGE ANIMATION */
+
+@keyframes floatImage{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+
+
+/* ABOUT */
+
+.about,
+.services,
+.work,
+.packages,
+.contact{
+
+    padding:100px 80px;
+}
+
+.about h2,
+.services h2,
+.work h2,
+.packages h2{
+
+    color:#00d9ff;
+
+    margin-bottom:10px;
+}
+
+.about h1,
+.services h1,
+.work h1,
+.packages h1{
+
+    font-size:50px;
+
+    margin-bottom:20px;
+}
+
+.about-boxes{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    margin-top:50px;
+}
+
+.about-card{
+
+    background:#071e39;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    transition:0.4s;
+}
+
+.about-card:hover{
+
+    transform:translateY(-10px);
+}
+
+
+
+/* SERVICES */
+
+.service-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    margin-top:50px;
+}
+
+.service-card{
+
+    background:#071e39;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:0.4s;
+}
+
+.service-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 30px rgba(0,217,255,0.3);
+}
+
+.service-card i{
+
+    font-size:50px;
+
+    color:#00d9ff;
+
+    margin-bottom:20px;
+}
+
+
+
+/* WORK */
+
+/* WORK SECTION */
+
+.work{
+
+    padding:80px 60px;
+
+    overflow:hidden;
+}
+
+.work h1{
+
+    margin-bottom:50px;
+}
+
+
+
+/* FLOATING WORK GRID */
+
+.work-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:18px;
+}
+
+
+
+/* SMALL PROFESSIONAL CARDS */
+
+.work-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:16px;
+
+    height:220px;
+
+    cursor:pointer;
+
+    transition:0.5s;
+
+    animation:floating 4s ease-in-out infinite;
+}
+
+
+
+/* DIFFERENT FLOATING SPEED */
+
+.work-card:nth-child(2){
+
+    animation-delay:1s;
+}
+
+.work-card:nth-child(3){
+
+    animation-delay:2s;
+}
+
+.work-card:nth-child(4){
+
+    animation-delay:1.5s;
+}
+
+.work-card:nth-child(5){
+
+    animation-delay:2.5s;
+}
+
+.work-card:nth-child(6){
+
+    animation-delay:3s;
+}
+
+
+
+/* IMAGE */
+
+.work-card img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:0.6s;
+}
+
+
+
+/* HOVER EFFECT */
+
+.work-card:hover img{
+
+    transform:scale(1.12);
+}
+
+
+
+/* OVERLAY */
+
+.work-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background:linear-gradient(to top,
+    rgba(0,0,0,0.7),
+    transparent);
+
+    z-index:1;
+}
+
+
+
+/* FLOATING ANIMATION */
+
+@keyframes floating{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* WORK IMAGE */
+/* WORK GRID */
+
+.work-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-top:40px;
+}
+
+
+
+/* WORK CARD */
+
+.work-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:18px;
+
+    height:240px;
+
+    cursor:pointer;
+
+    transition:0.5s;
+
+    animation:floating 4s ease-in-out infinite;
+}
+
+
+
+/* IMAGE */
+
+.work-card img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:0.6s;
+}
+
+
+
+/* HOVER */
+
+.work-card:hover img{
+
+    transform:scale(1.1);
+}
+
+
+
+/* FULL SCREEN POPUP */
+
+.image-popup{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.95);
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:99999;
+
+    animation:fadeIn 0.5s ease;
+}
+
+
+
+/* POPUP IMAGE */
+
+.image-popup img{
+
+    width:85%;
+
+    max-width:1200px;
+
+    border-radius:20px;
+
+    animation:zoomIn 0.5s ease;
+}
+
+
+
+/* CLOSE BUTTON */
+
+.close-popup{
+
+    position:absolute;
+
+    top:40px;
+    right:50px;
+
+    font-size:45px;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+
+
+.close-popup:hover{
+
+    transform:rotate(180deg);
+
+    color:#00d9ff;
+}
+
+
+
+/* ANIMATION */
+
+@keyframes zoomIn{
+
+    from{
+
+        transform:scale(0.7);
+
+        opacity:0;
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+    }
+}
+
+
+/* PACKAGES */
+
+.package-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    margin-top:50px;
+}
+
+.package-card{
+
+    background:#071e39;
+
+    padding:50px 40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:0.4s;
+}
+
+.package-card.active{
+
+    border:2px solid #f4b400;
+}
+
+.package-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.package-card h1{
+
+    color:#00d9ff;
+
+    margin:20px 0;
+}
+
+.package-card ul{
+
+    list-style:none;
+
+    margin:30px 0;
+}
+
+.package-card li{
+
+    margin-bottom:15px;
+}
+
+.package-card button{
+
+    padding:16px 35px;
+
+    border:none;
+
+    background:#00d9ff;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:700;
+}
+
+
+
+/* CLIENT SLIDER */
+
+.client-slider{
+
+    overflow:hidden;
+
+    margin-top:80px;
+}
+
+.slider-track{
+
+    display:flex;
+
+    width:calc(250px * 14);
+
+    animation:scroll 20s linear infinite;
+}
+
+
+
+/* CLIENT BOXES */
+
+.client-box{
+
+    
+
+    min-width:320px;
+
+    height:110px;
+
+    padding:20px;
+
+    text-align:center;
+
+    font-size:20px;
+
+    line-height:1.4;
+
+
+    background:#071e39;
+
+    margin-right:20px;
+
+    border-radius:18px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:28px;
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    transition:0.4s;
+
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+
+
+/* HOVER */
+
+.client-box:hover{
+
+    transform:translateY(-8px) scale(1.03);
+
+    box-shadow:0 0 30px rgba(0,217,255,0.3);
+}
+
+
+
+/* DIFFERENT COLORS */
+
+.glow1{
+    color:#00d9ff;
+}
+
+.glow2{
+    color:#66ff66;
+}
+
+.glow3{
+    color:#ffcc00;
+}
+
+.glow4{
+    color:#4da6ff;
+}
+
+.glow5{
+    color:#c266ff;
+}
+
+.glow6{
+    color:#00ffd5;
+}
+
+
+
+/* CONTACT */
+
+.contact{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:50px;
+}
+
+.contact-left{
+
+    width:40%;
+}
+
+.contact-right{
+
+    width:60%;
+}
+
+.contact-left h1{
+
+    font-size:60px;
+}
+
+.contact-left span{
+
+    color:#00d9ff;
+}
+
+.contact-right form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+.contact-right input,
+.contact-right textarea{
+
+    padding:22px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2f2f38;
+
+    color:white;
+
+    outline:none;
+}
+
+.contact-right button{
+
+    padding:20px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#00d9ff;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+}
+
+
+
+/* SOCIAL */
+
+.social-icons{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-top:40px;
+}
+
+.social-icons a{
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    border:2px solid #00d9ff;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#00d9ff;
+
+    text-decoration:none;
+
+    transition:0.4s;
+}
+
+.social-icons a:hover{
+
+    background:#00d9ff;
+
+    color:black;
+
+    transform:translateY(-10px);
+}
+
+
+
+/* FOOTER */
+
+footer{
+
+    padding:25px;
+
+    text-align:center;
+
+    background:#04152d;
+}
+
+
+
+/* ANIMATION */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+
+
+@keyframes scroll{
+
+    0%{
+        transform:translateX(0);
+    }
+
+    100%{
+        transform:translateX(-50%);
+    }
+}
+
+
+/* POPUP */
+
+.image-popup{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.95);
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:99999;
+}
+
+
+
+/* IMAGE */
+
+.image-popup img{
+
+    width:80%;
+
+    max-width:1200px;
+
+    max-height:85vh;
+
+    object-fit:contain;
+
+    border-radius:20px;
+}
+
+
+
+/* CLOSE */
+
+.close-popup{
+
+    position:absolute;
+
+    top:30px;
+    right:40px;
+
+    color:white;
+
+    font-size:45px;
+
+    cursor:pointer;
+}
+
+
+
+/* BUTTON */
+
+.slider-btn{
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:60px;
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,0.15);
+
+    color:white;
+
+    font-size:30px;
+
+    cursor:pointer;
+}
+
+
+
+/* PREV */
+
+.prev-btn{
+
+    left:30px;
+}
+
+
+
+/* NEXT */
+
+.next-btn{
+
+    right:30px;
+}
+
+
+
+/* ===== ADD THIS TO THE END OF style.css ===== */
+
+/* POPUP IMAGE SMOOTH TRANSITION */
+#popupImage {
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ENSURE POPUP IS PROPERLY CENTERED AND SCROLLABLE */
+.image-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    overflow: hidden;
+}
+
+/* POPUP IMAGE — FULL VISIBLE, CONTAINED */
+.image-popup img {
+    max-width: 80vw;
+    max-height: 80vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 16px;
+    display: block;
+}
+
+/* SLIDER BUTTONS */
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 56px;
+    height: 56px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 217, 255, 0.18);
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 100000;
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(0, 217, 255, 0.3);
+}
+
+.slider-btn:hover {
+    background: rgba(0, 217, 255, 0.4);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.prev-btn { left: 30px; }
+.next-btn { right: 30px; }
+
+/* CLOSE BUTTON */
+.close-popup {
+    position: absolute;
+    top: 28px;
+    right: 40px;
+    font-size: 42px;
+    color: white;
+    cursor: pointer;
+    transition: 0.4s;
+    z-index: 100001;
+    line-height: 1;
+}
+
+.close-popup:hover {
+    transform: rotate(90deg);
+    color: #00d9ff;
+}
+
+/* ============================================================ */
+/*  WORK SLIDESHOW CSS                                          */
+/*  PASTE THIS at the very END of your style.css               */
+/*  After the last line: .next-btn { right: 30px; }            */
+/* ============================================================ */
+
+
+/* ── WORK SECTION OVERRIDE ──────────────────────────────────── */
+/* ============================================================
+   WORK SECTION — COMPLETE FIX
+   
+   WHERE TO ADD:
+   Open style.css → find the line that says:
+   
+       #lbCurrent {
+           color: #00d9ff;
+           font-weight: 700;
+           font-size: 14px;
+       }
+   
+   That is the VERY LAST block in your style.css right now.
+   PASTE this entire block RIGHT AFTER that closing }
+   Nothing to delete — just append at the end.
+============================================================ */
+
+
+/* ── OVERRIDE: WORK SECTION PADDING ─────────────────────── */
+
+/* ============================================================
+   WORK SECTION — FINAL CSS
+   
+   WHERE TO ADD:
+   Open style.css → go to the very last line → paste
+   this ENTIRE block after it. Nothing to delete.
+============================================================ */
+
+
+/* ── SECTION ─────────────────────────────────────────────── */
+
+.work {
+    padding: 80px 20px 120px !important;
+    overflow: visible !important;
+}
+
+.work h2 {
+    color: #00d9ff !important;
+    letter-spacing: 2px !important;
+    font-size: 14px !important;
+    margin-bottom: 10px !important;
+    text-align: center !important;
+}
+
+.work h1 {
+    font-size: 50px !important;
+    margin-bottom: 60px !important;
+    text-align: center !important;
+}
+
+
+/* ── THREE-COLUMN LAYOUT ─────────────────────────────────── */
+/* gap: 50px = roughly "two finger" gap between sliders       */
+
+.work-showcase {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    gap: 80px !important;        
+    overflow: hidden;  /* two-finger gap */
+}
+
+
+/* ══════════════════════════════════════════════════════════
+   ALL THREE SLIDERS — IDENTICAL STYLES
+   All use .work-slideshow wrapper + .slide-track inside
+══════════════════════════════════════════════════════════ */
+
+.work-slideshow {
+    padding-left: 60px !important;
+    padding-right: 60px !important;
+    width: auto !important;        /* let padding expand the width */
+    box-sizing: border-box !important;
+    position: relative;
+    overflow: hidden;
+}
+ 
+     /* same width for all 3 */
+
+
+
+/* ── SLIDE CARD — portrait 3:4 ───────────────────────────── */
+
+.slide-track {
+    position: relative !important;
+    width: 280px !important;
+    height: 373px !important;       /* 280 × 4/3 = 373 */
+    border-radius: 20px !important;
+    overflow: hidden !important;
+    background: #071e39 !important;
+    box-shadow:
+        0 0 0 1.5px rgba(0, 217, 255, 0.2),
+        0 28px 70px rgba(0, 0, 0, 0.8) !important;
+    cursor: pointer !important;
+}
+
+
+/* ── INDIVIDUAL SLIDE ─────────────────────────────────────── */
+
+.slide {
+    position: absolute !important;
+    inset: 0 !important;
+    opacity: 0 !important;
+    transform: scale(1.04) !important;
+    transition: opacity 0.55s ease, transform 0.55s ease !important;
+    pointer-events: none !important;
+}
+
+.slide.active {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+    pointer-events: all !important;
+}
+
+
+/* ── IMAGE — full portrait, no crop ──────────────────────── */
+
+.slide img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;     /* entire image visible */
+    object-position: center !important;
+    display: block !important;
+    background: #071e39 !important;
+    transition: transform 0.4s ease !important;
+}
+
+.slide.active:hover img {
+    transform: scale(1.03) !important;
+}
+
+
+/* ── HOVER OVERLAY ────────────────────────────────────────── */
+
+.slide-overlay {
+    position: absolute !important;
+    inset: 0 !important;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.65) 0%,
+        transparent 55%
+    ) !important;
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: center !important;
+    padding-bottom: 20px !important;
+    opacity: 0 !important;
+    transition: opacity 0.35s ease !important;
+    pointer-events: none !important;
+}
+
+.slide.active:hover .slide-overlay {
+    opacity: 1 !important;
+}
+
+.zoom-hint {
+    color: white !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.8px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    background: rgba(0, 217, 255, 0.15) !important;
+    border: 1px solid rgba(0, 217, 255, 0.45) !important;
+    padding: 8px 18px !important;
+    border-radius: 50px !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+.zoom-hint i {
+    font-size: 13px !important;
+    color: #00d9ff !important;
+}
+
+
+/* ── LEFT / RIGHT ARROWS — outside card ──────────────────── */
+
+.slide-arrow {
+    position: absolute !important;
+    top: 186px !important;          /* 373/2 - 21 = centered */
+    width: 42px !important;
+    height: 42px !important;
+    border-radius: 50% !important;
+    border: 1.5px solid rgba(0, 217, 255, 0.35) !important;
+    background: rgba(2, 20, 38, 0.88) !important;
+    color: white !important;
+    font-size: 15px !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: 0.3s ease !important;
+    backdrop-filter: blur(10px) !important;
+    z-index: 20 !important;
+    transform: none !important;
+}
+
+.slide-arrow:hover {
+    background: #00d9ff !important;
+    color: #021426 !important;
+    border-color: #00d9ff !important;
+    box-shadow: 0 0 18px rgba(0, 217, 255, 0.5) !important;
+    transform: scale(1.1) !important;
+}
+
+/* arrows just outside the card edges */
+.slide-prev {
+    left: 8px !important;
+}
+ 
+.slide-next {
+    right: 8px !important;
+}
+
+
+/* ── DOTS ─────────────────────────────────────────────────── */
+
+.slide-dots {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    margin-top: 18px !important;
+}
+
+.dot {
+    width: 7px !important;
+    height: 7px !important;
+    border-radius: 50% !important;
+    background: rgba(255, 255, 255, 0.2) !important;
+    cursor: pointer !important;
+    transition: 0.3s ease !important;
+    border: 1.5px solid transparent !important;
+}
+
+.dot.active {
+    background: #00d9ff !important;
+    border-color: #00d9ff !important;
+    box-shadow: 0 0 8px rgba(0, 217, 255, 0.65) !important;
+    transform: scale(1.4) !important;
+}
+
+.dot:hover:not(.active) {
+    background: rgba(0, 217, 255, 0.4) !important;
+}
+
+
+/* ── COUNTER ──────────────────────────────────────────────── */
+
+.slide-counter {
+    margin-top: 10px !important;
+    font-size: 12px !important;
+    color: rgba(255, 255, 255, 0.3) !important;
+    letter-spacing: 2px !important;
+    text-align: center !important;
+}
+
+#currentSlide,
+#leftCurrent,
+#rightCurrent {
+    color: #00d9ff !important;
+    font-weight: 700 !important;
+    font-size: 14px !important;
+}
+
+
+/* ══════════════════════════════════════════════════════════
+   LIGHTBOX
+══════════════════════════════════════════════════════════ */
+
+.lightbox {
+    position: fixed !important;
+    inset: 0 !important;
+    background: rgba(0, 0, 0, 0.97) !important;
+    z-index: 999999 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transition: opacity 0.3s ease !important;
+}
+
+.lightbox.open {
+    opacity: 1 !important;
+    pointer-events: all !important;
+}
+
+.lb-img-wrap {
+    max-width: 90vw !important;
+    max-height: 90vh !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.lb-img-wrap img {
+    max-width: 90vw !important;
+    max-height: 88vh !important;
+    width: auto !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+    border-radius: 16px !important;
+    box-shadow: 0 0 80px rgba(0, 0, 0, 0.85) !important;
+    transition: opacity 0.18s ease, transform 0.18s ease !important;
+}
+
+.lb-close {
+    position: absolute !important;
+    top: 24px !important;
+    right: 32px !important;
+    width: 46px !important;
+    height: 46px !important;
+    border-radius: 50% !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.2) !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: white !important;
+    font-size: 18px !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: 0.3s ease !important;
+    z-index: 10 !important;
+}
+
+.lb-close:hover {
+    background: #00d9ff !important;
+    color: #021426 !important;
+    border-color: #00d9ff !important;
+    transform: rotate(90deg) scale(1.1) !important;
+}
+
+.lb-arrow {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 52px !important;
+    height: 52px !important;
+    border-radius: 50% !important;
+    border: 1.5px solid rgba(0, 217, 255, 0.3) !important;
+    background: rgba(2, 20, 38, 0.75) !important;
+    color: white !important;
+    font-size: 18px !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: 0.3s ease !important;
+    backdrop-filter: blur(10px) !important;
+    z-index: 10 !important;
+}
+
+.lb-arrow:hover {
+    background: #00d9ff !important;
+    color: #021426 !important;
+    border-color: #00d9ff !important;
+    transform: translateY(-50%) scale(1.1) !important;
+    box-shadow: 0 0 22px rgba(0, 217, 255, 0.45) !important;
+}
+
+.lb-prev { left: 28px !important; }
+.lb-next { right: 28px !important; }
+
+.lb-counter {
+    position: absolute !important;
+    bottom: 24px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    font-size: 12px !important;
+    color: rgba(255, 255, 255, 0.4) !important;
+    letter-spacing: 2px !important;
+}
+
+#lbCurrent {
+    color: #00d9ff !important;
+    font-weight: 700 !important;
+    font-size: 14px !important;
+}
+
+/* ============================================================
+   SLIDER VISIBILITY FIX
+   
+   WHERE TO ADD:
+   Open style.css → scroll to the very LAST LINE →
+   paste this entire block AFTER everything already there.
+   Nothing to delete.
+============================================================ */
+
+
+/* ── FIX 1: Make broken/missing images show a visible        */
+/*   placeholder so you know the slot is there               */
+
+#leftSlideshow .slide,
+#rightSlideshow .slide {
+    background: #0a2a4a !important;
+    border: 1.5px solid rgba(0, 217, 255, 0.25) !important;
+}
+
+
+/* ── FIX 2: Ensure images inside ALL sliders are visible ─── */
+/*   object-fit: cover shows the image filling the card.     */
+/*   If your images are portrait (3:4), cover works better   */
+/*   than contain which leaves black bars around the image.  */
+
+#leftSlideshow .slide img,
+#rightSlideshow .slide img,
+#centerSlideshow .slide img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;       /* fills card, no black bars */
+    object-position: center top !important;
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    background: #0a2a4a !important;
+}
+
+
+/* ── FIX 3: Active slide must be on top and fully visible ── */
+
+#leftSlideshow .slide.active,
+#rightSlideshow .slide.active,
+#centerSlideshow .slide.active {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+    pointer-events: all !important;
+    z-index: 2 !important;
+}
+
+/* Non-active slides hidden behind */
+#leftSlideshow .slide:not(.active),
+#rightSlideshow .slide:not(.active),
+#centerSlideshow .slide:not(.active) {
+    opacity: 0 !important;
+    z-index: 1 !important;
+    pointer-events: none !important;
+}
+
+
+/* ── FIX 4: Slide track must clip its children correctly ─── */
+
+#leftSlideshow .slide-track,
+#rightSlideshow .slide-track,
+#centerSlideshow .slide-track {
+    position: relative !important;
+    overflow: hidden !important;
+    width: 280px !important;
+    height: 373px !important;
+}
+
+
+/* ── FIX 5: Each slide must fill the track fully ─────────── */
+
+#leftSlideshow .slide,
+#rightSlideshow .slide,
+#centerSlideshow .slide {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* FIX: Proper arrow containment */
+.work-showcase {
+    overflow-x: clip !important;
+    overflow-y: visible !important;
+}
+
+#leftSlideshow,
+#rightSlideshow,
+#centerSlideshow {
+    position: relative !important;
+    overflow: visible !important;
+    isolation: isolate !important;
+}
+
+/* Keep arrows inside their own slideshow boundary */
+.slide-arrow {
+    z-index: 5 !important;
+}
+
+/* The real fix — give the work section a stacking context */
+.work {
+    position: relative !important;
+    z-index: 1 !important;
+    isolation: isolate !important;
+}
+
+/* Hero sits above work section visually */
+.hero {
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+.navbar {
+    z-index: 999 !important;
+}
+
+
+
